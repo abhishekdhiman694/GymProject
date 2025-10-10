@@ -1,3 +1,22 @@
-🚀 Fitness Empire is a full-stack MERN application for gym and fitness management. It enables users to explore workout plans, manage diet/yoga routines, track progress, 
-and purchase memberships with integrated Razorpay payments. 
-The platform features secure JWT authentication, a responsive React frontend, a Node.js/Express backend, and MongoDB for data storage.
+# GymProject 🏋️‍♂️
+
+A Full-Stack MERN Gym Management System that allows users to manage workouts, memberships, and payments online.
+
+## 🚀 Features
+- User authentication (JWT)
+- Payment integration (Razorpay)
+- Personalized workout and diet plans
+- Admin dashboard for management
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js
+- **Backend:** Node.js + Express.js
+- **Database:** MongoDB
+- **Authentication:** JWT
+- **Payment Gateway:** Razorpay
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/abhishekdhiman694/GymProject.git
